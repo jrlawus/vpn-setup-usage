@@ -65,12 +65,23 @@ As you can see the IP address in this screenshot is different from the one at th
 
 <p>(Sign up for ProtonVPN and test the VPN connection)
 On your actual computer, sign up for the free version of Proton VPN https://account.protonvpn.com/signup?plan=free&language=en  
+<img width="1917" height="1068" alt="image" src="https://github.com/user-attachments/assets/cc9f8879-11b0-4e2a-aa0e-4426b4b2ad06" />
 
 Back within your VM, download the Proton VPN client
-
 Login to the VPN (https://account.protonvpn.com/login) and choose a VPN server in yet another country (such as Japan)
+<img width="1441" height="1012" alt="image" src="https://github.com/user-attachments/assets/5a1fbf3c-4c36-4e6a-b639-7bd847a763c6" />
 
-Browse to https://whatismyipaddress.com/  and take note of this in a text file
+Just for reference, on the protonVPN client it shows at the bottom what the IP address currently is without connecting to a VPN server.
+<img width="1907" height="1117" alt="image" src="https://github.com/user-attachments/assets/e4e3253d-b3a4-4ff8-8513-5da084625ab8" />
+Now, I will connect to the Albania server and see what happens to the IP address
+<img width="1918" height="1051" alt="image" src="https://github.com/user-attachments/assets/7c8686b7-32e5-44e0-bf40-811cb711ca38" />
+
+Next, Browse to https://whatismyipaddress.com/ and take note of this in the text file
+<img width="1842" height="716" alt="image" src="https://github.com/user-attachments/assets/cff1bc57-ef4d-48f4-8b4d-0140fe2106cf" />
+
 <p>Try browsing to Google, Disney, and/or Amazon and see if there is anything different about the sites in relation to the location of your VPN server. For example, the language or URL may be different
+<img width="1917" height="746" alt="image" src="https://github.com/user-attachments/assets/2e64ed86-a726-47e3-96ea-dc6bc9b6be67" />
+As you can see, the google homepage has changed to the Albanian language. It is as if your computer is in Albania now.
 
+And that wraps up a walkthrough for setting up and using a VPN client
 <br />
