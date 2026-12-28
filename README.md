@@ -57,7 +57,9 @@ Select Review + Create
 <img width="1457" height="960" alt="image" src="https://github.com/user-attachments/assets/33634a84-8b94-4da4-bf20-8abab325bdcc" />
 
 Log into the VM with Remote Desktop using the IP address
-Browse to https://whatismyipaddress.com/ and take note of this in a text file
+<img width="1192" height="831" alt="image" src="https://github.com/user-attachments/assets/efba19d8-1799-43cb-bb01-14978ecb3069" />
+
+Browse to https://whatismyipaddress.com/ and take note of ipv4 address in your original text file
 
 <p>(Sign up for ProtonVPN and test the VPN connection)
 On your actual computer, sign up for the free version of Proton VPN https://account.protonvpn.com/signup?plan=free&language=en  
