@@ -60,6 +60,8 @@ Log into the VM with Remote Desktop using the IP address
 <img width="1192" height="831" alt="image" src="https://github.com/user-attachments/assets/efba19d8-1799-43cb-bb01-14978ecb3069" />
 
 Browse to https://whatismyipaddress.com/ and take note of ipv4 address in your original text file
+<img width="1913" height="872" alt="image" src="https://github.com/user-attachments/assets/755c31e5-c17f-469c-9e7a-a55b392cdcd0" />
+As you can see the IP address in this screenshot is different from the one at the beginning of this walkthrough
 
 <p>(Sign up for ProtonVPN and test the VPN connection)
 On your actual computer, sign up for the free version of Proton VPN https://account.protonvpn.com/signup?plan=free&language=en  
