@@ -35,7 +35,7 @@ This tutorial outlines the implementation of a VPN server within Azure Virtual M
 
 <p>
 (Create Virtual Machine in Azure)
-<p>Browse to https://whatismyipaddress.com/ FROM WITHIN YOUR OWN MACHINE and take note of this in a text file
+<p>Browse to https://whatismyipaddress.com/ (within your own PC/Mac) and take note of this in a text file
 <p>In the text file you should take note of these three things:
 <p>IP Address from personal computer:
 
