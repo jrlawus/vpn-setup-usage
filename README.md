@@ -42,7 +42,8 @@ This tutorial outlines the implementation of a VPN server within Azure Virtual M
 <p>IP Address from within VM:
 
 <p>IP Address using VPN within VM:
-Create a Resource Group
+ 
+<p>Create a Resource Group
 Create a Windows 10 Virtual Machine in another geographic location (try a different country)
 Log into the VM with Remote Desktop
 Browse to https://whatismyipaddress.com/ and take note of this in a text file
