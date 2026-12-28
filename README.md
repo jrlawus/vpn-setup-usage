@@ -38,7 +38,7 @@ This tutorial outlines the implementation of a VPN server within Azure Virtual M
 <p>Browse to https://whatismyipaddress.com/ (within your own PC/Mac) 
 <img width="1915" height="1142" alt="image" src="https://github.com/user-attachments/assets/3cd6348f-d3aa-4a60-8810-fd11dc5d3245" />
 
-<p>In the text file you should take note of these three things:
+<p>In the text file you should take note of these three things as we move through the setup and usage:
 <p>IP Address from personal computer:
 
 <p>IP Address from within VM:
@@ -46,8 +46,17 @@ This tutorial outlines the implementation of a VPN server within Azure Virtual M
 <p>IP Address using VPN within VM:
  
 <p>Create a Resource Group
-Create a Windows 10 Virtual Machine in another geographic location (try a different country)
-Log into the VM with Remote Desktop
+Create a Windows 10 Virtual Machine in another geographic location (try a different country - in this case, I chose Switzerland)
+<img width="1456" height="956" alt="image" src="https://github.com/user-attachments/assets/10df6bfe-d16d-4641-a423-a7d2eae640f1" />
+
+
+Select Windows 10 or 11 as the image
+For VM size, going with 2vCPUs and 8GB should be okay
+Input the account username and password (this what you will use to login to your VM once its been created)
+Select Review + Create 
+<img width="1457" height="960" alt="image" src="https://github.com/user-attachments/assets/33634a84-8b94-4da4-bf20-8abab325bdcc" />
+
+Log into the VM with Remote Desktop using the IP address
 Browse to https://whatismyipaddress.com/ and take note of this in a text file
 
 <p>(Sign up for ProtonVPN and test the VPN connection)
