@@ -2,8 +2,8 @@
 <img src="https://i.imgur.com/pU5A58S.png" alt="Microsoft Active Directory Logo"/>
 </p>
 
-<h1>Setting up a VPN (Azure)</h1>
-This tutorial outlines the implementation of enabling & unlocking accounts and resetting passwords in Active Directory within Azure Virtual Machines.<br />
+<h1>Setting up & using a VPN (Azure)</h1>
+This tutorial outlines the implementation of a VPN server within Azure Virtual Machines.<br />
 
 
 <h2>Video Demonstration</h2>
@@ -14,6 +14,7 @@ This tutorial outlines the implementation of enabling & unlocking accounts and r
 
 - Microsoft Azure (Virtual Machines/Compute)
 - Remote Desktop
+- Proton VPN client
 - Various Command-Line Tools
 - Various Network Protocols (SSH, RDH, DNS, HTTP/S, ICMP)
 - Wireshark (Protocol Analyzer)
