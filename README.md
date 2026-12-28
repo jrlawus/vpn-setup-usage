@@ -1,5 +1,7 @@
 <p align="center">
 <img src="https://i.imgur.com/pU5A58S.png" alt="Microsoft Active Directory Logo"/>
+ <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/1dc15bba-fa93-450f-87b7-f42cc7dc418d" />
+
 </p>
 
 <h1>Setting up & using a VPN (Azure)</h1>
