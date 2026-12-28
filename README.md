@@ -34,29 +34,26 @@ This tutorial outlines the implementation of a VPN server within Azure Virtual M
 <h2>Actions and Observations</h2>
 
 <p>
-Dealing with Account Lockouts
-Get logged into dc-1
-Pick a random user account you created previously
-Attempt to log in with it 10 times with a bad password
+(Create Virtual Machine in Azure)
+<p>Browse to https://whatismyipaddress.com/ FROM WITHIN YOUR OWN MACHINE and take note of this in a text file
+<p>In the text file you should take note of these three things:
+<p>IP Address from personal computer:
 
-Configure Group Policy to Lockout the account after 5 attempts:
-How To Configure Account Lockout Threshold in Group Policy
+<p>IP Address from within VM:
 
-Attempt to log in with it 6 times with a bad password
+<p>IP Address using VPN within VM:
+Create a Resource Group
+Create a Windows 10 Virtual Machine in another geographic location (try a different country)
+Log into the VM with Remote Desktop
+Browse to https://whatismyipaddress.com/ and take note of this in a text file
 
-Observe that the account has been locked out within Active Directory
-Unlock the account
-Reset the password
-Attempt to login with it
+(Sign up for ProtonVPN and test the VPN connection)
+On your actual computer, sign up for the free version of Proton VPN https://account.protonvpn.com/signup?plan=free&language=en  
+Back within your VM, download the Proton VPN client
+Login to the VPN (https://account.protonvpn.com/login) and choose a VPN server in yet another country (such as Japan)
+Browse to https://whatismyipaddress.com/  and take note of this in a text file
+Try browsing to Google, Disney, and/or Amazon and see if there is anything different about the sites in relation to the location of your VPN server. For example, the language or URL may be different
 
-Enabling and Disabling Accounts
-Disable the same account in Active Directory
-Attempt to login with it, observe the error message
-Re-enable the account and attempt to login with it.
-
-Observing Logs
-Observe the logs in the Domain Controller
-Observe the logs on the client Machine
 
 </p>
 <p>
